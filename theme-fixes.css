@@ -1,0 +1,43 @@
+/* Dark-theme surfaces: preserve the colored specimens, but give the surrounding
+   workspace enough contrast to make every label and code sample readable. */
+:root[data-theme="dark"] .hero-art,
+:root[data-theme="dark"] .stage-color,
+:root[data-theme="dark"] .stage-radius,
+:root[data-theme="dark"] .stage-transform,
+:root[data-theme="dark"] .stage-transition,
+:root[data-theme="dark"] .stage-responsive {
+  background-color: #303832;
+}
+:root[data-theme="dark"] .hero-art:before {
+  background-image: linear-gradient(#b8c5b31a 1px, transparent 1px), linear-gradient(90deg, #b8c5b31a 1px, transparent 1px);
+}
+:root[data-theme="dark"] .hero-art:after {
+  background: radial-gradient(ellipse at center, transparent 30%, #303832 80%);
+}
+:root[data-theme="dark"] .transform-grid {
+  background-image: linear-gradient(#c0b49c24 1px, transparent 1px), linear-gradient(90deg, #c0b49c24 1px, transparent 1px);
+}
+:root[data-theme="dark"] .transform-grid:before,
+:root[data-theme="dark"] .transform-grid:after {
+  background: #b7a990;
+}
+:root[data-theme="dark"] .grid-axis,
+:root[data-theme="dark"] .stage-note {
+  color: #c0c8b9;
+}
+:root[data-theme="dark"] .transition-orbit {
+  border-color: #687669;
+}
+:root[data-theme="dark"] .responsive-preview {
+  background: #414b40;
+}
+:root[data-theme="dark"] .editor textarea {
+  color: #e6eadf;
+  caret-color: #b6d59f;
+}
+:root[data-theme="dark"] .theme-panel {
+  border-color: #526055;
+}
+:root[data-theme="dark"] .theme-state {
+  color: #cbd4c8;
+}
