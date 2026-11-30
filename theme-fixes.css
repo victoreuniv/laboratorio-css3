@@ -1,43 +1,25 @@
-/* Dark-theme surfaces: preserve the colored specimens, but give the surrounding
-   workspace enough contrast to make every label and code sample readable. */
+/* Dark-theme surfaces and an explicit, responsive selector for the six experiments. */
 :root[data-theme="dark"] .hero-art,
 :root[data-theme="dark"] .stage-color,
 :root[data-theme="dark"] .stage-radius,
 :root[data-theme="dark"] .stage-transform,
 :root[data-theme="dark"] .stage-transition,
-:root[data-theme="dark"] .stage-responsive {
-  background-color: #303832;
-}
-:root[data-theme="dark"] .hero-art:before {
-  background-image: linear-gradient(#b8c5b31a 1px, transparent 1px), linear-gradient(90deg, #b8c5b31a 1px, transparent 1px);
-}
-:root[data-theme="dark"] .hero-art:after {
-  background: radial-gradient(ellipse at center, transparent 30%, #303832 80%);
-}
-:root[data-theme="dark"] .transform-grid {
-  background-image: linear-gradient(#c0b49c24 1px, transparent 1px), linear-gradient(90deg, #c0b49c24 1px, transparent 1px);
-}
-:root[data-theme="dark"] .transform-grid:before,
-:root[data-theme="dark"] .transform-grid:after {
-  background: #b7a990;
-}
-:root[data-theme="dark"] .grid-axis,
-:root[data-theme="dark"] .stage-note {
-  color: #c0c8b9;
-}
-:root[data-theme="dark"] .transition-orbit {
-  border-color: #687669;
-}
-:root[data-theme="dark"] .responsive-preview {
-  background: #414b40;
-}
-:root[data-theme="dark"] .editor textarea {
-  color: #e6eadf;
-  caret-color: #b6d59f;
-}
-:root[data-theme="dark"] .theme-panel {
-  border-color: #526055;
-}
-:root[data-theme="dark"] .theme-state {
-  color: #cbd4c8;
-}
+:root[data-theme="dark"] .stage-responsive { background-color:#303832; }
+:root[data-theme="dark"] .hero-art:before {background-image:linear-gradient(#b8c5b31a 1px,transparent 1px),linear-gradient(90deg,#b8c5b31a 1px,transparent 1px)}
+:root[data-theme="dark"] .hero-art:after {background:radial-gradient(ellipse at center,transparent 30%,#303832 80%)}
+:root[data-theme="dark"] .transform-grid {background-image:linear-gradient(#c0b49c24 1px,transparent 1px),linear-gradient(90deg,#c0b49c24 1px,transparent 1px)}
+:root[data-theme="dark"] .transform-grid:before,:root[data-theme="dark"] .transform-grid:after {background:#b7a990}
+:root[data-theme="dark"] .grid-axis,:root[data-theme="dark"] .stage-note {color:#c0c8b9}
+:root[data-theme="dark"] .transition-orbit {border-color:#687669}
+:root[data-theme="dark"] .responsive-preview {background:#414b40}
+:root[data-theme="dark"] .editor textarea {color:#e6eadf;caret-color:#b6d59f}
+:root[data-theme="dark"] .theme-panel {border-color:#526055}
+:root[data-theme="dark"] .theme-state {color:#cbd4c8}
+.experiment-nav {display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:-17px 0 25px;padding:13px 15px;border:1px solid var(--line);background:var(--card)}
+.experiment-nav-label {font:8px var(--mono);letter-spacing:.1em;color:var(--muted);margin-right:5px}
+.experiment-nav-button {display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 9px;cursor:pointer;font:10px var(--sans);transition:background .18s,border-color .18s,color .18s}
+.experiment-nav-button span {font:8px var(--mono);color:var(--green)}
+.experiment-nav-button:hover,.experiment-nav-button:focus-visible,.experiment-nav-button[aria-current="true"] {background:var(--green);border-color:var(--green);color:#fff;outline:none}
+.experiment-nav-button:hover span,.experiment-nav-button:focus-visible span,.experiment-nav-button[aria-current="true"] span {color:#fff}
+.experiment.is-selected {outline:2px solid var(--green);outline-offset:3px}
+@media(max-width:640px){.experiment-nav{margin:-8px 0 20px;gap:6px;padding:10px}.experiment-nav-label{width:100%;margin-bottom:3px}.experiment-nav-button{flex:1 1 29%;justify-content:center;padding:9px 5px}}
