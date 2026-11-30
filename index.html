@@ -1,5 +1,58 @@
-  <span class="top-note"><span class="live-dot"></span> CUADERNO INTERACTIVO <span class="top-index">N.º 01 / 06</span></span>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e7">
+  <meta name="description" content="Un laboratorio visual e interactivo para aprender CSS3 experimentando.">
+  <title>CSS de campo — laboratorio visual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#experimentos">Saltar al laboratorio</a>
+  <header class="topbar">
+    <a class="wordmark" href="#inicio" aria-label="CSS de campo, inicio"><span class="mark">c<span>·</span></span><span>CSS <i>de campo</i></span></a>
+    <span class="top-note"><span class="live-dot"></span> CUADERNO INTERACTIVO <span class="top-index">N.º 01 / 06</span></span>
     <div class="top-actions">
-      <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Activar modo oscuro"><span class="theme-icon" aria-hidden="true">☼</span><span class="theme-text">Claro</span></button>
+      <div class="theme-panel"><span class="panel-label">APARIENCIA</span><button class="theme-toggle" type="button" aria-pressed="false" aria-label="Cambiar a modo oscuro"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-text">Modo oscuro</span><span class="theme-state">OFF</span></button></div>
       <a class="top-link" href="#guia">Cómo usarlo <span aria-hidden="true">↗</span></a>
     </div>
+  </header>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="eyebrow"><span>NOTAS DE INTERFAZ</span><span class="eyebrow-line"></span><span>EDICIÓN 2025</span></p><h1 id="hero-title">Mira lo que<br>puede hacer <em>CSS.</em></h1><p class="hero-intro">Seis pequeñas pruebas para entender el lenguaje visual de la web. Observa, toca el código y descubre qué cambia.</p><a class="start-link" href="#experimentos"><span class="start-icon">↓</span> Entrar al laboratorio <span class="start-count">06 EXPERIMENTOS</span></a></div>
+      <div class="hero-art" aria-label="Ilustración abstracta de capas de color"><div class="art-label">FIG. 01 — LUZ / COLOR</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-sun"></div><div class="art-shadow"></div><span class="art-coordinate coord-a">42° 18′ N</span><span class="art-coordinate coord-b">01° 37′ W</span><span class="art-cross cross-a">+</span><span class="art-cross cross-b">+</span><div class="art-caption">ESTUDIO DE<br>SUPERFICIES<span>CSS / 2025</span></div></div>
+      <div class="hero-meta"><span>01 — 06</span><span class="meta-rule"></span><span>DESLIZA PARA EXPLORAR</span></div>
+    </section>
+    <section class="lab" id="experimentos" aria-labelledby="lab-title"><div class="section-heading"><div><p class="eyebrow">EL MUESTRARIO <span class="eyebrow-line"></span> 6 PRUEBAS</p><h2 id="lab-title">Seis propiedades,<br><em>seis posibilidades.</em></h2></div><p class="section-aside">Cada muestra tiene su receta.<br>Edita los valores y pulsa <b>Aplicar</b>.</p></div>
+      <div class="experiment-grid">
+        <article class="experiment" data-experiment="01"><div class="experiment-head"><span class="specimen-no">01</span><span class="specimen-tag">LUZ Y PROFUNDIDAD</span></div><h3>Color, degradado<br>y sombra</h3><p class="experiment-desc">Apila tonos y desenfoques para dar volumen a una superficie plana.</p><div class="stage stage-color"><div class="color-orb" data-preview><span>LUZ<br>EN CAPAS</span></div><span class="stage-note">MUESTRA A — TINTA LUMINOSA</span></div><div class="editor"><div class="editor-bar"><span>CSS · .color-orb</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-color">Edita el CSS de color, degradado y sombra</label><textarea id="code-color" data-code data-target="color" spellcheck="false">background: linear-gradient(135deg, #f8b86b 0%, #ef765f 48%, #9a5bd4 100%);
+box-shadow: 14px 18px 40px rgba(221, 100, 91, .3);
+color: #fff;</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div></article>
+        <article class="experiment" data-experiment="02"><div class="experiment-head"><span class="specimen-no">02</span><span class="specimen-tag">GEOMETRÍA AMABLE</span></div><h3>Bordes<br>redondeados</h3><p class="experiment-desc">Un radio transforma una caja rígida en una forma suave y orgánica.</p><div class="stage stage-radius"><div class="radius-shape" data-preview><span class="radius-label">border-radius<br><b>varía la forma</b></span><i class="radius-orbit"></i></div><span class="stage-note">MUESTRA B — RADIOS EN TENSIÓN</span></div><div class="editor"><div class="editor-bar"><span>CSS · .radius-shape</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-radius">Edita el CSS de los bordes redondeados</label><textarea id="code-radius" data-code data-target="radius" spellcheck="false">border-radius: 18% 52% 22% 58% / 48% 24% 62% 34%;
+background: linear-gradient(145deg, #c8d8ae, #668c71);
+box-shadow: 12px 16px 30px rgba(39, 68, 51, .2);</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div></article>
+        <article class="experiment" data-experiment="03"><div class="experiment-head"><span class="specimen-no">03</span><span class="specimen-tag">ESPACIO Y PERSPECTIVA</span></div><h3>Transformar<br>el plano</h3><p class="experiment-desc">Rota, inclina o escala un objeto sin alterar el espacio que ocupa.</p><div class="stage stage-transform"><div class="transform-grid"><span class="grid-axis axis-x">X</span><span class="grid-axis axis-y">Y</span><div class="transform-shape" data-preview>ROTAR<br><b>+ INCLINAR</b></div></div><span class="stage-note">MUESTRA C — PLANO CARTESIANO</span></div><div class="editor"><div class="editor-bar"><span>CSS · .transform-shape</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-transform">Edita las transformaciones CSS</label><textarea id="code-transform" data-code data-target="transform" spellcheck="false">transform: rotate(-9deg) skewY(-4deg);
+background: #ee8065;
+box-shadow: 12px 18px 0 #bd5946;</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div></article>
+        <article class="experiment" data-experiment="04"><div class="experiment-head"><span class="specimen-no">04</span><span class="specimen-tag">RESPUESTA AL TACTO</span></div><h3>Transiciones<br>con intención</h3><p class="experiment-desc">Una transición bien medida hace que la interfaz responda, no solo cambie.</p><div class="stage stage-transition"><div class="transition-orbit"><div class="hover-chip" data-preview tabindex="0" role="button" aria-label="Pasa el cursor o enfoca para ver la transición"><span>pasa por aquí</span><b>✳</b></div></div><span class="stage-note">MUESTRA D — PRUEBA HOVER O FOCO</span></div><div class="editor"><div class="editor-bar"><span>CSS · .hover-chip</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-transition">Edita el CSS de la transición</label><textarea id="code-transition" data-code data-target="transition" spellcheck="false">transition: transform .35s cubic-bezier(.2,.8,.2,1), background .35s;
+background: #263d36;
+color: #f5edda;</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div></article>
+        <article class="experiment" data-experiment="05"><div class="experiment-head"><span class="specimen-no">05</span><span class="specimen-tag">MOVIMIENTO CONTINUO</span></div><h3>Animar con<br>@keyframes</h3><p class="experiment-desc">Define los momentos clave y deja que el navegador dibuje el movimiento.</p><div class="stage stage-animation"><div class="animation-scene"><div class="animation-track"></div><div class="animation-planet" data-preview><span></span></div><div class="animation-star star-one">✳</div><div class="animation-star star-two">✳</div><div class="animation-caption">ÓRBITA N.º 05</div></div><span class="stage-note">MUESTRA E — HAZ PAUSA O REANUDA</span></div><div class="editor"><div class="editor-bar"><span>CSS · .animation-planet</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-animation">Edita el CSS de la animación</label><textarea id="code-animation" data-code data-target="animation" spellcheck="false">animation: orbit 4s ease-in-out infinite alternate;
+background: linear-gradient(135deg, #f8c56d, #e9785d);
+box-shadow: 0 0 30px rgba(244, 159, 91, .45);</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div><button class="motion-button" type="button" aria-pressed="false">Ⅱ <span>Pausar animación</span></button></article>
+        <article class="experiment" data-experiment="06"><div class="experiment-head"><span class="specimen-no">06</span><span class="specimen-tag">DISEÑO QUE SE ADAPTA</span></div><h3>Una rejilla<br>que respira</h3><p class="experiment-desc">Grid distribuye el contenido; la rejilla se adapta al espacio disponible.</p><div class="stage stage-responsive"><div class="responsive-preview" data-preview><div class="responsive-cell cell-one">A<span>01</span></div><div class="responsive-cell cell-two">B<span>02</span></div><div class="responsive-cell cell-three">C<span>03</span></div><div class="responsive-cell cell-four">D<span>04</span></div></div><span class="stage-note">MUESTRA F — CAMBIA EL ANCHO DE VENTANA</span></div><div class="editor"><div class="editor-bar"><span>CSS · .responsive-preview</span><button class="copy-button" type="button">Copiar</button></div><label class="visually-hidden" for="code-responsive">Edita la rejilla CSS responsive</label><textarea id="code-responsive" data-code data-target="responsive" spellcheck="false">display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 10px;</textarea><div class="editor-actions"><button class="apply-button" type="button">Aplicar cambios ↗</button><button class="reset-button" type="button">Restaurar</button></div></div></article>
+      </div>
+    </section>
+    <section class="guide" id="guia" aria-labelledby="guide-title"><div class="guide-mark">?</div><div><p class="eyebrow">MÉTODO DE CAMPO</p><h2 id="guide-title">No hay respuestas incorrectas.<br><em>Solo valores por explorar.</em></h2></div><ol><li><span>01</span><p><b>Observa</b> la muestra antes de tocar nada.</p></li><li><span>02</span><p><b>Experimenta</b> cambiando valores en el editor.</p></li><li><span>03</span><p><b>Aplica</b> y compara. Puedes volver al original.</p></li></ol></section>
+  </main>
+  <footer class="footer"><a class="wordmark footer-mark" href="#inicio"><span class="mark">c<span>·</span></span><span>CSS <i>de campo</i></span></a><span>HECHO PARA APRENDER HACIENDO <span class="footer-star">✳</span></span><a href="#inicio">VOLVER ARRIBA ↑</a></footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
